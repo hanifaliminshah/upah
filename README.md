@@ -1,6 +1,6 @@
 # Upah Marketplace Concept
 
-[**Open the live demo**](https://hanifaliminshah.github.io/upah/)
+[**Open the live demo**](https://rawcdn.githack.com/hanifaliminshah/upah/f49cb3e4c90d3ac747b3c74bbc01fb34358ee634/index.html)
 
 Start on **Explore** to browse sample services. Use the floating **Demo account** button to switch between the sample customer and providers.
 
