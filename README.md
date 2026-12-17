@@ -2,7 +2,11 @@
 
 An interactive marketplace prototype for booking local services in Brunei.
 
-Open `index.html` to browse the marketplace or `provider.html` to open the provider workspace. The prototype includes its photos, fonts, and sample data. It stores bookings and listings in the browser.
+## Open the prototype
+
+[Download the Upah prototype](https://github.com/hanifaliminshah/upah/archive/refs/heads/main.zip)
+
+Unzip the download and open `index.html` in your browser to browse the marketplace. Open `provider.html` to go directly to the provider workspace. The prototype includes its photos, fonts, and sample data. It stores bookings and listings in the browser.
 
 ## Try a booking
 
